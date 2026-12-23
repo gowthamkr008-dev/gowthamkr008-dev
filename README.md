@@ -4,12 +4,11 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gowthamkr008-dev"><img src="https://www.gitskins.com/api/section/hero?username=gowthamkr008-dev&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F322768340%3Fu%3D6623311dd91cf23b8aef88b897dd8e7656cc01d5%26v%3D4" alt="gowthamkr008-dev hero visual" /></a>
 </p>
 
-**gowtham K R** · Product-minded developer
+**gowtham K R** ·
 
 ## Runtime notes
 
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
+<pre><code>ROLE        = Embedded engineer
 PUBLIC_REPOS = 16
 COMMUNITY   = 1 followers</code></pre>
 
