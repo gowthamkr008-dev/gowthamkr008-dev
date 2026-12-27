@@ -1,89 +1,52 @@
-<h2 align="center">Systems Profile</h2>
+## Systems profile
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/322768340?v=4" width="140" alt="gowtham K R" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gowthamkr008-dev"><img src="./hero.svg" alt="gowthamkr008-dev hero visual" /></a>
 </p>
 
-<h1 align="center">gowtham K R</h1>
+**gowtham K R** ·
 
-<p align="center"><b>@gowthamkr008-dev</b><br/>Embedded Engineer · Building with C on GitHub</p>
+## Runtime notes
+
+<pre><code>ROLE         = Embedded engineer
+PUBLIC_REPOS = 16
+COMMUNITY    = 1 followers</code></pre>
+
+Building useful things and learning in public.
+
+## Service toolkit
+
+<p><code>gowthamkr008-dev@github:~$ toolbox --list</code></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-FF6B35?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-FF6B35?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Git-FF6B35?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="./stack.svg" alt="gowthamkr008-dev stack visual" />
 </p>
 
----
+## System signals
 
-<h2 align="center">Runtime Notes</h2>
-
-<div align="center">
-
-| Role | Public Repos | Community |
-|:---:|:---:|:---:|
-| Embedded Engineer | 16 | 1 follower |
-
-</div>
-
-<p align="center">Building useful things and learning in public.</p>
-
----
-
-<h2 align="center">Service Toolkit</h2>
-
-<p align="center"><code>gowthamkr008-dev@github:~$ toolbox --list</code></p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="160"><b>C</b><br/><sub>Primary language</sub></td>
-    <td align="center" width="160"><b>C++</b><br/><sub>Language</sub></td>
-    <td align="center" width="160"><b>Assembly</b><br/><sub>Low-level</sub></td>
-    <td align="center" width="160"><b>Git</b><br/><sub>Version control</sub></td>
-  </tr>
+<table>
+<tr><td align="center"><b>16</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>175</b><br/><sub>contributions</sub></td></tr>
 </table>
 
----
+## Reliable work
 
-<h2 align="center">System Signals</h2>
-
-<table align="center">
-  <tr>
-    <td align="center" width="160"><b>16</b><br/><sub>Repos</sub></td>
-    <td align="center" width="160"><b>0</b><br/><sub>Stars</sub></td>
-    <td align="center" width="160"><b>175</b><br/><sub>Contributions</sub></td>
-  </tr>
-</table>
-
----
-
-<h2 align="center">Reliable Work</h2>
-
-<table align="center">
-  <tr>
-    <td align="center" width="320"><a href="https://github.com/gowthamkr008-dev/mini_shell"><b>mini_shell</b></a><br/><sub>C · 0 stars</sub></td>
-    <td align="center" width="320"><a href="https://github.com/gowthamkr008-dev/linux"><b>linux</b></a><br/><sub>C · 0 stars</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/gowthamkr008-dev/source_to_html"><b>source_to_html</b></a><br/><sub>C · 0 stars</sub></td>
-    <td align="center"><a href="https://github.com/gowthamkr008-dev/PET_questions"><b>PET_questions</b></a><br/><sub>C · 0 stars</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/gowthamkr008-dev/Inverted_search_project"><b>Inverted_search_project</b></a><br/><sub>C · 0 stars</sub></td>
-    <td align="center"><a href="https://github.com/gowthamkr008-dev/Arbitrary_Precision_Calculator"><b>Arbitrary_Precision_Calculator</b></a><br/><sub>C · 0 stars</sub></td>
-  </tr>
-</table>
+- [mini_shell](https://github.com/gowthamkr008-dev/mini_shell) — C · 0 stars
+- [linux](https://github.com/gowthamkr008-dev/linux) — C · 0 stars
+- [source_to_html](https://github.com/gowthamkr008-dev/source_to_html) — C · 0 stars
+- [PET_questions](https://github.com/gowthamkr008-dev/PET_questions) — C · 0 stars
+- [Inverted_search_project](https://github.com/gowthamkr008-dev/Inverted_search_project) — C · 0 stars
+- [Arbitrary_Precision_Calculator](https://github.com/gowthamkr008-dev/Arbitrary_Precision_Calculator) — C · 0 stars
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=gowthamkr008-dev&theme=satan" width="100%" alt="Contribution heatmap" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=gowthamkr008-dev&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F322768340%3Fu%3D6623311dd91cf23b8aef88b897dd8e7656cc01d5%26v%3D4" alt="gowthamkr008-dev heatmap visual" />
 </p>
 
----
-
-<h2 align="center">Open a Channel</h2>
+## Open a channel
 
 <p align="center">
-  <a href="https://github.com/gowthamkr008-dev"><img src="https://www.gitskins.com/api/section/social?username=gowthamkr008-dev&theme=satan" width="100%" alt="GitHub" /></a>
+  <img src="https://www.gitskins.com/api/section/social?username=gowthamkr008-dev&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F322768340%3Fu%3D6623311dd91cf23b8aef88b897dd8e7656cc01d5%26v%3D4" alt="gowthamkr008-dev social visual" />
 </p>
 
-<p align="center"><sub>gowtham K R · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub></p>
+<a href="https://github.com/gowthamkr008-dev">GitHub</a>
+
+<p align="center"><sub>gowtham K R · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gowthamkr008-dev">GitSkins</a></sub></p>
